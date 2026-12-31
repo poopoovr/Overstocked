@@ -11,3 +11,4 @@ Browse and preview thousands of Gorilla Tag cosmetics, including rare, discontin
 Drop the DLL into your `BepInEx/plugins` folder.
 
 Made by **poopoovr**
+Original: [notabird/Overstocked](https://codeberg.org/notabird/Overstocked)
